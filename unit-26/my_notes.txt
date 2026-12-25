@@ -1,0 +1,5 @@
+My name is Ogonna.
+I am learning Python programming.
+I am currently studying file handling.
+Python makes it possible to read and write files.
+I am improving my programming skills every day.

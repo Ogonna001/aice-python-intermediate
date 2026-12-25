@@ -1,0 +1,7 @@
+LEARNING REPORT
+====================
+1. Python Programming
+2. File Handling
+3. Csv Data Processing
+4. Software Engineering
+5. Devops Learning
